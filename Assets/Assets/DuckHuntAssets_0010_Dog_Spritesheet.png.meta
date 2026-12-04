@@ -1,0 +1,1079 @@
+fileFormatVersion: 2
+guid: c90580492be052d44b6be3cd170c5ed0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4752660490522361837
+    second: DuckHuntAssets_0010_Dog_Spritesheet_0
+  - first:
+      213: 3511285397850507371
+    second: DuckHuntAssets_0010_Dog_Spritesheet_1
+  - first:
+      213: -6571004993908274211
+    second: DuckHuntAssets_0010_Dog_Spritesheet_2
+  - first:
+      213: 961238473589349345
+    second: DuckHuntAssets_0010_Dog_Spritesheet_3
+  - first:
+      213: -3779334230918625061
+    second: DuckHuntAssets_0010_Dog_Spritesheet_4
+  - first:
+      213: 6059296530379784779
+    second: DuckHuntAssets_0010_Dog_Spritesheet_5
+  - first:
+      213: 3885924047332927684
+    second: DuckHuntAssets_0010_Dog_Spritesheet_6
+  - first:
+      213: -601326171210948819
+    second: DuckHuntAssets_0010_Dog_Spritesheet_7
+  - first:
+      213: -2283318191216217521
+    second: DuckHuntAssets_0010_Dog_Spritesheet_8
+  - first:
+      213: -3882238400563138323
+    second: DuckHuntAssets_0010_Dog_Spritesheet_9
+  - first:
+      213: 8604689878562493357
+    second: DuckHuntAssets_0010_Dog_Spritesheet_10
+  - first:
+      213: -7679560428766659508
+    second: DuckHuntAssets_0010_Dog_Spritesheet_11
+  - first:
+      213: -8394117106987349442
+    second: DuckHuntAssets_0010_Dog_Spritesheet_12
+  - first:
+      213: 6294201446660860947
+    second: DuckHuntAssets_0010_Dog_Spritesheet_13
+  - first:
+      213: -163389262411718530
+    second: DuckHuntAssets_0010_Dog_Spritesheet_14
+  - first:
+      213: -4795846382455589070
+    second: DuckHuntAssets_0010_Dog_Spritesheet_15
+  - first:
+      213: -7466246833867260903
+    second: DuckHuntAssets_0010_Dog_Spritesheet_16
+  - first:
+      213: 8784381870189404570
+    second: DuckHuntAssets_0010_Dog_Spritesheet_17
+  - first:
+      213: 4178535053485659728
+    second: DuckHuntAssets_0010_Dog_Spritesheet_18
+  - first:
+      213: 2989078793467362331
+    second: DuckHuntAssets_0010_Dog_Spritesheet_19
+  - first:
+      213: -5893087406623584507
+    second: DuckHuntAssets_0010_Dog_Spritesheet_20
+  - first:
+      213: -4817570681312282102
+    second: DuckHuntAssets_0010_Dog_Spritesheet_21
+  - first:
+      213: -6722021985487560911
+    second: DuckHuntAssets_0010_Dog_Spritesheet_22
+  - first:
+      213: -1952138946396189733
+    second: DuckHuntAssets_0010_Dog_Spritesheet_23
+  - first:
+      213: 203053741900141708
+    second: DuckHuntAssets_0010_Dog_Spritesheet_24
+  - first:
+      213: -4949006084843000192
+    second: DuckHuntAssets_0010_Dog_Spritesheet_25
+  - first:
+      213: -4062035020250779929
+    second: DuckHuntAssets_0010_Dog_Spritesheet_26
+  - first:
+      213: -3812484050614774949
+    second: DuckHuntAssets_0010_Dog_Spritesheet_27
+  - first:
+      213: 7079340441071293852
+    second: DuckHuntAssets_0010_Dog_Spritesheet_28
+  - first:
+      213: -7030017925902126447
+    second: DuckHuntAssets_0010_Dog_Spritesheet_29
+  - first:
+      213: 5564791395070298131
+    second: DuckHuntAssets_0010_Dog_Spritesheet_30
+  - first:
+      213: 4351730681113239726
+    second: DuckHuntAssets_0010_Dog_Spritesheet_31
+  - first:
+      213: -5739834199753753326
+    second: DuckHuntAssets_0010_Dog_Spritesheet_32
+  - first:
+      213: 8811902976438469426
+    second: DuckHuntAssets_0010_Dog_Spritesheet_33
+  - first:
+      213: -4574359491393546301
+    second: DuckHuntAssets_0010_Dog_Spritesheet_34
+  - first:
+      213: 5922714329685939638
+    second: DuckHuntAssets_0010_Dog_Spritesheet_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DuckHuntAssets_0010_Dog_Spritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 423
+        width: 56
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 310816ce6782b0eb0800000000000000
+      internalID: -4752660490522361837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckHuntAssets_0010_Dog_Spritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 423
+        width: 53
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6845eb37779ab030800000000000000
+      internalID: 3511285397850507371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckHuntAssets_0010_Dog_Spritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 423
+        width: 55
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb87c0d5c91fc4a0800000000000000
+      internalID: -6571004993908274211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckHuntAssets_0010_Dog_Spritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 423
+        width: 54
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eb5bb28c41075d00800000000000000
+      internalID: 961238473589349345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckHuntAssets_0010_Dog_Spritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 367
+        width: 56
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd80f9e6a8b1d8bc0800000000000000
+      internalID: -3779334230918625061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckHuntAssets_0010_Dog_Spritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 367
+        width: 55
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b424b024712f61450800000000000000
+      internalID: 6059296530379784779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckHuntAssets_0010_Dog_Spritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 310
+        width: 54
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c86d6125539de530800000000000000
+      internalID: 3885924047332927684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckHuntAssets_0010_Dog_Spritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 248
+        width: 36
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2f53d28809a7a7f0800000000000000
+      internalID: -601326171210948819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckHuntAssets_0010_Dog_Spritesheet_8
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 251
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f42be5fd3360050e0800000000000000
+      internalID: -2283318191216217521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckHuntAssets_0010_Dog_Spritesheet_9
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 175
+        width: 58
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de0bd016eb48f1ac0800000000000000
+      internalID: -3882238400563138323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckHuntAssets_0010_Dog_Spritesheet_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 175
+        width: 45
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da3dd1edadff96770800000000000000
+      internalID: 8604689878562493357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckHuntAssets_0010_Dog_Spritesheet_11
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 175
+        width: 58
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4c77346a78bc6590800000000000000
+      internalID: -7679560428766659508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckHuntAssets_0010_Dog_Spritesheet_12
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 119
+        width: 31
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3a4df217fa128b80800000000000000
+      internalID: -8394117106987349442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckHuntAssets_0010_Dog_Spritesheet_13
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 119
+        width: 31
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31c68fc1ede795750800000000000000
+      internalID: 6294201446660860947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckHuntAssets_0010_Dog_Spritesheet_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 65
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7026ddd4568bbdf0800000000000000
+      internalID: -163389262411718530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckHuntAssets_0010_Dog_Spritesheet_15
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 73
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2377468ef1bb17db0800000000000000
+      internalID: -4795846382455589070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckHuntAssets_0010_Dog_Spritesheet_16
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 67
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91cf4fdff00926890800000000000000
+      internalID: -7466246833867260903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckHuntAssets_0010_Dog_Spritesheet_17
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 73
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a916500f4c468e970800000000000000
+      internalID: 8784381870189404570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckHuntAssets_0010_Dog_Spritesheet_18
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 73
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 056d7880e732df930800000000000000
+      internalID: 4178535053485659728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckHuntAssets_0010_Dog_Spritesheet_19
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 73
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1c764a63575b7920800000000000000
+      internalID: 2989078793467362331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckHuntAssets_0010_Dog_Spritesheet_20
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 73
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50f8fd10a3c873ea0800000000000000
+      internalID: -5893087406623584507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckHuntAssets_0010_Dog_Spritesheet_21
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 73
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0a7b0c6dfc842db0800000000000000
+      internalID: -4817570681312282102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckHuntAssets_0010_Dog_Spritesheet_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13fd5a67e9496b2a0800000000000000
+      internalID: -6722021985487560911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckHuntAssets_0010_Dog_Spritesheet_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 23
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdb89db98fb98e4e0800000000000000
+      internalID: -1952138946396189733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckHuntAssets_0010_Dog_Spritesheet_24
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 0
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c84954c6d4461d200800000000000000
+      internalID: 203053741900141708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckHuntAssets_0010_Dog_Spritesheet_25
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 4
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08eafa1df29915bb0800000000000000
+      internalID: -4949006084843000192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckHuntAssets_0010_Dog_Spritesheet_26
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 0
+        width: 21
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ee61c0bba0c0a7c0800000000000000
+      internalID: -4062035020250779929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckHuntAssets_0010_Dog_Spritesheet_27
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 0
+        width: 25
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b53934394f5571bc0800000000000000
+      internalID: -3812484050614774949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckHuntAssets_0010_Dog_Spritesheet_28
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 0
+        width: 23
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c959c1a8f9ede3260800000000000000
+      internalID: 7079340441071293852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckHuntAssets_0010_Dog_Spritesheet_29
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 0
+        width: 21
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 192b9f961fb507e90800000000000000
+      internalID: -7030017925902126447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckHuntAssets_0010_Dog_Spritesheet_30
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 0
+        width: 26
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 318c0505a4c1a3d40800000000000000
+      internalID: 5564791395070298131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckHuntAssets_0010_Dog_Spritesheet_31
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 0
+        width: 21
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea06ced7ff3746c30800000000000000
+      internalID: 4351730681113239726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckHuntAssets_0010_Dog_Spritesheet_32
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 0
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21df90ec4330850b0800000000000000
+      internalID: -5739834199753753326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckHuntAssets_0010_Dog_Spritesheet_33
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 0
+        width: 18
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23382d1d11b2a4a70800000000000000
+      internalID: 8811902976438469426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckHuntAssets_0010_Dog_Spritesheet_34
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 0
+        width: 52
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c71d80574c9480c0800000000000000
+      internalID: -4574359491393546301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DuckHuntAssets_0010_Dog_Spritesheet_35
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 0
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b5db0f8d45b13250800000000000000
+      internalID: 5922714329685939638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DuckHuntAssets_0010_Dog_Spritesheet_0: -4752660490522361837
+      DuckHuntAssets_0010_Dog_Spritesheet_1: 3511285397850507371
+      DuckHuntAssets_0010_Dog_Spritesheet_10: 8604689878562493357
+      DuckHuntAssets_0010_Dog_Spritesheet_11: -7679560428766659508
+      DuckHuntAssets_0010_Dog_Spritesheet_12: -8394117106987349442
+      DuckHuntAssets_0010_Dog_Spritesheet_13: 6294201446660860947
+      DuckHuntAssets_0010_Dog_Spritesheet_14: -163389262411718530
+      DuckHuntAssets_0010_Dog_Spritesheet_15: -4795846382455589070
+      DuckHuntAssets_0010_Dog_Spritesheet_16: -7466246833867260903
+      DuckHuntAssets_0010_Dog_Spritesheet_17: 8784381870189404570
+      DuckHuntAssets_0010_Dog_Spritesheet_18: 4178535053485659728
+      DuckHuntAssets_0010_Dog_Spritesheet_19: 2989078793467362331
+      DuckHuntAssets_0010_Dog_Spritesheet_2: -6571004993908274211
+      DuckHuntAssets_0010_Dog_Spritesheet_20: -5893087406623584507
+      DuckHuntAssets_0010_Dog_Spritesheet_21: -4817570681312282102
+      DuckHuntAssets_0010_Dog_Spritesheet_22: -6722021985487560911
+      DuckHuntAssets_0010_Dog_Spritesheet_23: -1952138946396189733
+      DuckHuntAssets_0010_Dog_Spritesheet_24: 203053741900141708
+      DuckHuntAssets_0010_Dog_Spritesheet_25: -4949006084843000192
+      DuckHuntAssets_0010_Dog_Spritesheet_26: -4062035020250779929
+      DuckHuntAssets_0010_Dog_Spritesheet_27: -3812484050614774949
+      DuckHuntAssets_0010_Dog_Spritesheet_28: 7079340441071293852
+      DuckHuntAssets_0010_Dog_Spritesheet_29: -7030017925902126447
+      DuckHuntAssets_0010_Dog_Spritesheet_3: 961238473589349345
+      DuckHuntAssets_0010_Dog_Spritesheet_30: 5564791395070298131
+      DuckHuntAssets_0010_Dog_Spritesheet_31: 4351730681113239726
+      DuckHuntAssets_0010_Dog_Spritesheet_32: -5739834199753753326
+      DuckHuntAssets_0010_Dog_Spritesheet_33: 8811902976438469426
+      DuckHuntAssets_0010_Dog_Spritesheet_34: -4574359491393546301
+      DuckHuntAssets_0010_Dog_Spritesheet_35: 5922714329685939638
+      DuckHuntAssets_0010_Dog_Spritesheet_4: -3779334230918625061
+      DuckHuntAssets_0010_Dog_Spritesheet_5: 6059296530379784779
+      DuckHuntAssets_0010_Dog_Spritesheet_6: 3885924047332927684
+      DuckHuntAssets_0010_Dog_Spritesheet_7: -601326171210948819
+      DuckHuntAssets_0010_Dog_Spritesheet_8: -2283318191216217521
+      DuckHuntAssets_0010_Dog_Spritesheet_9: -3882238400563138323
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
